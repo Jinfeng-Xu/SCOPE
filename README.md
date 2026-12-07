@@ -121,6 +121,15 @@ bash scripts/evaluate_stability_tools.sh configs/tools_main.env
 
 ---
 
-## Outputs
+## Citing SCOPE
 
-By default, selected code files and stability summaries are written to `results/`, while downstream recommender checkpoints and logs are written under `TIGER-backbone/ckpt/` and `TIGER-backbone/logs/`. These generated files are ignored by `.gitignore`.
+If you find SCOPE useful in your research, please consider citing our [paper](https://arxiv.org/pdf/2612.01572).
+
+```
+@article{xu2026semantic,
+  title={Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation},
+  author={Xu, Jinfeng and Chen, Zheyu and Peng, Ziyue and Yang, Shuo and Li, Jinze and Chen, Jian and Yuan, Wenhao and Li, Shujie and Leung, Victor},
+  journal={arXiv preprint arXiv:2612.01572},
+  year={2026}
+}
+```
